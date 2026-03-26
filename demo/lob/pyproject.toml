@@ -7,8 +7,8 @@ authors = ["Jason Sherman <tools@usingtechnolo.gy>"]
 [tool.poetry.dependencies]
 python = "^3.10"
 Random-Word = "^1.0.11"
-requests = "^2.32.3"
-aiohttp = "^3.9.5"
+requests = "^2.33.0"
+aiohttp = "^3.13.3"
 
 [tool.poetry.dev-dependencies]
 
